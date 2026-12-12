@@ -1,0 +1,10 @@
+name = "osa-youtube-ai"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
+
+# Add secrets through Cloudflare Dashboard > Worker > Settings > Variables and Secrets.
+# Never put API keys or admin tokens in this file.
+# Required secrets: OSA_ADMIN_TOKEN, GEMINI_API_KEY
